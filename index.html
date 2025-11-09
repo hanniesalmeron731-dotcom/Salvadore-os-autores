@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escritores Salvadoreños</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f3ee;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #3a3a3a;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+        main {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 30px;
+        }
+        .autor {
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.2s ease;
+        }
+        .autor:hover {
+            transform: scale(1.02);
+        }
+        .autor img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        .contenido {
+            padding: 20px;
+        }
+        .contenido h2 {
+            color: #4a4a4a;
+            margin-top: 0;
+        }
+        .contenido p {
+            text-align: justify;
+            line-height: 1.6;
+        }
+        footer {
+            text-align: center;
+            background-color: #3a3a3a;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Escritores Salvadoreños Destacados</h1>
+        <p>Conoce la vida y legado de algunos autores importantes de El Salvador</p>
+    </header>
+
+    <main>
+        <!-- Salarrué -->
+        <div class="autor">
+            <img src="img/Salarrue.jpg" alt="Salarrué">
+            <div class="contenido">
+                <h2>Salarrué (Salvador Salazar Arrué)</h2>
+                <p><strong>Biografía:</strong> Nació en Sonsonate en 1899. Fue pintor, narrador y diplomático salvadoreño, considerado una de las figuras más representativas de la literatura nacional.</p>
+                <p><strong>Prólogo / Obra:</strong> Su obra más conocida, <em>"Cuentos de barro"</em> (1933), retrata la vida del campesino salvadoreño con lenguaje popular y una profunda sensibilidad social.</p>
+                <p><strong>Por qué fue famoso:</strong> Fue el primer escritor en dar voz a los pueblos rurales del país, mostrando su cultura, su forma de hablar y sus costumbres con autenticidad y respeto.</p>
+            </div>
+        </div>
+
+        <!-- Claudia Lars -->
+        <div class="autor">
+            <img src="img/ClaudiaLars.jpg" alt="Claudia Lars">
+            <div class="contenido">
+                <h2>Claudia Lars (Carmen Brannon Vega)</h2>
+                <p><strong>Biografía:</strong> Nació en Armenia, Sonsonate, en 1899. Fue una de las poetas más importantes de El Salvador y representante del modernismo y el posmodernismo literario.</p>
+                <p><strong>Prólogo / Obra:</strong> Su libro <em>"Tierra de infancia"</em> es un canto nostálgico a la niñez y a la naturaleza, lleno de ternura, musicalidad y belleza poética.</p>
+                <p><strong>Por qué fue famosa:</strong> Por su lenguaje lírico y por representar la sensibilidad femenina con profundidad emocional, abriendo camino a otras mujeres en la literatura salvadoreña.</p>
+            </div>
+        </div>
+
+        <!-- Roque Dalton -->
+        <div class="autor">
+            <img src="img/images.jpg" alt="Roque Dalton">
+            <div class="contenido">
+                <h2>Roque Dalton</h2>
+                <p><strong>Biografía:</strong> Nació en San Salvador en 1935. Fue poeta, periodista y revolucionario. Su vida y obra estuvieron marcadas por el compromiso político y social.</p>
+                <p><strong>Prólogo / Obra:</strong> En <em>"Taberna y otros lugares"</em>, mezcla humor, crítica y poesía comprometida con los problemas sociales y la identidad latinoamericana.</p>
+                <p><strong>Por qué fue famoso:</strong> Por su estilo irreverente, su poesía comprometida con la justicia social y su trágica muerte que lo convirtió en símbolo de lucha y resistencia.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Proyecto escolar — Hannie Salmerón - G12</p>
+    </footer>
+</body>
+</html>
